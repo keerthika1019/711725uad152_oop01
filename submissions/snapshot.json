@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T08:28:48Z",
+  "generated_at": "2026-12-17T08:30:31Z",
   "installation_id": "99538914-0ed1-4831-a594-45019968e6b5",
   "integrity_flags": [],
-  "log_head_hash": "39d378e82b0b77c9ecdde2a3fdb81a6bb7b38a7daab0d0482e28205d09aa6298",
-  "log_head_seq": 116,
-  "previous_commit": "0202c777ed771f665702872da2699da869412e03",
-  "previous_snapshot_hash": "24db4a5da0b32429c5b4acf30b43d60fd34e6f90e785fa0b4509abf016443920",
+  "log_head_hash": "9d6faefdfab577c438dad12518e98d33446dec4cdfcfba1a180c555a400b7763",
+  "log_head_seq": 118,
+  "previous_commit": "84ecac5acb78b69d542f28ffc21ee602878ef9bc",
+  "previous_snapshot_hash": "c8db114d70c9325199278eaab193f26e03f6754346e4ea2c0f004c2cbbf3b1ef",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "3a97827a-c9d3-4d84-ab46-271309ece448",
+  "snapshot_id": "b3e2a262-a75d-48a2-b944-4bbfc58f0686",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -784,9 +784,12 @@
           },
           {
             "activity_id": "m6-predict-enum",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           },
           {
             "activity_id": "m6-predict-except",
@@ -820,18 +823,21 @@
           },
           {
             "activity_id": "m6-version",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           }
         ],
-        "activities_passed": 2,
+        "activities_passed": 4,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 417
+    "xp_total": 427
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
@@ -853,6 +859,7 @@
     "work/m5-dunder-methods/m5-linked-list.py",
     "work/m5-dunder-methods/m5-playlist.py",
     "work/m5-dunder-methods/m5-vector.py",
-    "work/m6-advanced/m6-fix-default.py"
+    "work/m6-advanced/m6-fix-default.py",
+    "work/m6-advanced/m6-version.py"
   ]
 }
